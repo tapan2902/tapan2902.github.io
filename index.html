@@ -493,7 +493,7 @@
   <div>
     <div class="hero-meta fade-in">
       <span>Portfolio / Vol. 01</span>
-      <span>19 Projects</span>
+      <span>20 Projects</span>
       <span>2019 — 2026</span>
     </div>
 
@@ -532,16 +532,66 @@
 </header>
 
 <div class="section-head" id="work">
-  <div class="eyebrow">Selected work · 01—19</div>
+  <div class="eyebrow">Selected work · 01—20</div>
   <h2>Projects, in order of depth.</h2>
 </div>
 
 <main class="projects">
 
-  <!-- 01 RL Traffic Signal Control -->
+  <!-- 01 Hammer Saw Arm Actuator -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">01 / Research</div>
+      <div class="project-num">01 / Mechanical</div>
+      <h3 class="project-title">Ball-Screw Arm Actuator for a Hammer-Saw Combat Robot</h3>
+      <div class="project-meta">
+        <span>Northeastern University</span>
+        <span>ME 5374 · Robot Design</span>
+        <span>SolidWorks · FEA</span>
+      </div>
+      <p class="project-desc">
+        Designed the arm actuator for a 3 lb hammer-saw combat robot: a spinning
+        blade on a 200 mm arm that must swing 200° in 0.25 s. Most robots in this
+        class use a hobby servo, which strips on impact and gives no force feedback.
+        This one drives a 63 g frameless BLDC through an 8 mm lead ball screw, a
+        twin-link slider-crank, and a 21/37 spur gear stage. It is fast, it
+        backdrives under a hit instead of breaking, and it reports arm position and
+        force. Sized from the arm's inertia back to the motor: optimized the linkage
+        for minimum RMS torque under a 40° transmission-angle limit, compared five
+        frameless motors, specified a preloaded face-to-face angular-contact bearing
+        pair, and ran FEA on the side plates. A VESC runs FOC and closes the arm
+        loop with gain scheduling. Every motion and strength requirement is met;
+        modelled mass (1.51 kg) misses its target, and the report lays out a path
+        to about 1.1 kg.
+      </p>
+      <div class="project-stats">
+        <div class="pstat">
+          <span class="num">1.8×</span>
+          <span class="label">Peak torque margin from a 63 g motor</span>
+        </div>
+        <div class="pstat">
+          <span class="num">15.5</span>
+          <span class="label">Min. side-plate factor of safety (FEA)</span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">SolidWorks</span><span class="tag">FEA</span>
+        <span class="tag">Ball Screw</span><span class="tag">Slider-Crank</span>
+        <span class="tag">Frameless BLDC</span><span class="tag">Toleranced Drawings</span>
+        <span class="tag">Combat Robotics</span>
+        <a href="https://github.com/tapan2902/hammer-saw-arm-actuator" class="tag" style="color:var(--accent);border-color:var(--accent);text-decoration:none;" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="project-imgs triple">
+      <figure class="img-a"><img src="images/hammer-saw-motion.gif" alt="Animated CAD of the arm actuator swinging through its full stroke" loading="lazy"><figcaption>Full 200° swing: screw, slider-crank, gear stage</figcaption></figure>
+      <figure><img src="images/hammer-saw-1.jpg" alt="Isometric CAD render of the hammer-saw arm actuator" loading="lazy"><figcaption>Isometric assembly</figcaption></figure>
+      <figure><img src="images/hammer-saw-2.jpg" alt="Section view of the frameless motor and bearing arrangement" loading="lazy"><figcaption>Motor section: preloaded 7000 pair</figcaption></figure>
+    </div>
+  </article>
+
+  <!-- 02 RL Traffic Signal Control -->
+  <article class="project">
+    <div class="project-text">
+      <div class="project-num">02 / Research</div>
       <h3 class="project-title">Adaptive Traffic Signal Control via RL</h3>
       <div class="project-meta">
         <span>Northeastern University</span>
@@ -581,10 +631,10 @@
     </div>
   </article>
 
-  <!-- 02 Maze-Solving Robot -->
-  <article class="project">
+  <!-- 03 Maze-Solving Robot -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">02 / Controls</div>
+      <div class="project-num">03 / Controls</div>
       <h3 class="project-title">Maze-Solving Robot: PID, LQR, MPC & SMC</h3>
       <div class="project-meta">
         <span>Northeastern University</span>
@@ -623,10 +673,10 @@
     </div>
   </article>
 
-  <!-- 03 Tunnel SLAM -->
-  <article class="project reverse">
+  <!-- 04 Tunnel SLAM -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">03 / Research</div>
+      <div class="project-num">04 / Research</div>
       <h3 class="project-title">Underground Tunnel 3D Mapping</h3>
       <div class="project-meta">
         <span>Northeastern University</span>
@@ -664,10 +714,10 @@
     </div>
   </article>
 
-  <!-- 04 ROS2 SLAM Robot -->
-  <article class="project">
+  <!-- 05 ROS2 SLAM Robot -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">04 / Research</div>
+      <div class="project-num">05 / Research</div>
       <h3 class="project-title">ROS2 SLAM Testing Platform</h3>
       <div class="project-meta">
         <span>Personal project</span>
@@ -693,10 +743,10 @@
     </div>
   </article>
 
-  <!-- 05 Combat Robot -->
-  <article class="project reverse">
+  <!-- 06 Combat Robot -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">05 / Competition</div>
+      <div class="project-num">06 / Competition</div>
       <h3 class="project-title">Plastic Antweight Combat Robot</h3>
       <div class="project-meta">
         <span>NU Robotics</span>
@@ -731,10 +781,10 @@
     </div>
   </article>
 
-  <!-- 06 ABU ROBOCON -->
-  <article class="project">
+  <!-- 07 ABU ROBOCON -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">06 / Team lead</div>
+      <div class="project-num">07 / Team lead</div>
       <h3 class="project-title">ABU ROBOCON</h3>
       <div class="project-meta">
         <span>Rajarshi Shahu College of Engineering</span>
@@ -770,10 +820,10 @@
     </div>
   </article>
 
-  <!-- 07 IoT Vehicle Tracking -->
-  <article class="project reverse">
+  <!-- 08 IoT Vehicle Tracking -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">07 / IoT</div>
+      <div class="project-num">08 / IoT</div>
       <h3 class="project-title">IoT Vehicle Tracking System</h3>
       <div class="project-meta">
         <span>Rajarshi Shahu College</span>
@@ -804,10 +854,10 @@
     </div>
   </article>
 
-  <!-- 08 Motor Driven Roller -->
-  <article class="project">
+  <!-- 09 Motor Driven Roller -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">08 / Startup</div>
+      <div class="project-num">09 / Startup</div>
       <h3 class="project-title">Motor Driven Roller <span style="color: var(--ink-faint); font-size: 0.7em;">(MDR)</span></h3>
       <div class="project-meta">
         <span>RollNDrive Pvt Ltd · Co-founder</span>
@@ -842,10 +892,10 @@
     </div>
   </article>
 
-  <!-- 09 Mecanum Sorter -->
-  <article class="project reverse">
+  <!-- 10 Mecanum Sorter -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">09 / Industrial</div>
+      <div class="project-num">10 / Industrial</div>
       <h3 class="project-title">Mecanum Wheel Parcel Sorter</h3>
       <div class="project-meta">
         <span>RollNDrive</span>
@@ -879,10 +929,10 @@
     </div>
   </article>
 
-  <!-- 10 BLDC Motor Controller -->
-  <article class="project">
+  <!-- 11 BLDC Motor Controller -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">10 / Hardware</div>
+      <div class="project-num">11 / Hardware</div>
       <h3 class="project-title">Closed-Loop BLDC Motor Controller</h3>
       <div class="project-meta">
         <span>RollNDrive · Custom PCB</span>
@@ -908,10 +958,10 @@
     </div>
   </article>
 
-  <!-- 11 All-in-One Motherboard -->
-  <article class="project reverse">
+  <!-- 12 All-in-One Motherboard -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">11 / Hardware</div>
+      <div class="project-num">12 / Hardware</div>
       <h3 class="project-title">All-in-One Robotics Motherboard</h3>
       <div class="project-meta">
         <span>Robot Sumo · Robot Soccer</span>
@@ -938,10 +988,10 @@
     </div>
   </article>
 
-  <!-- 12 High-Power Motor Controller -->
-  <article class="project">
+  <!-- 13 High-Power Motor Controller -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">12 / Hardware</div>
+      <div class="project-num">13 / Hardware</div>
       <h3 class="project-title">High-Power Brushed DC Motor Controller</h3>
       <div class="project-meta">
         <span>Custom PCB</span>
@@ -966,10 +1016,10 @@
     </div>
   </article>
 
-  <!-- 13 Wire Cutting Machine -->
-  <article class="project reverse">
+  <!-- 14 Wire Cutting Machine -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">13 / Industrial</div>
+      <div class="project-num">14 / Industrial</div>
       <h3 class="project-title">Automatic Wire Cutting Machine</h3>
       <div class="project-meta">
         <span>ATmega-based controller</span>
@@ -993,10 +1043,10 @@
     </div>
   </article>
 
-  <!-- 14 Milk Dairy Display -->
-  <article class="project">
+  <!-- 15 Milk Dairy Display -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">14 / Industrial</div>
+      <div class="project-num">15 / Industrial</div>
       <h3 class="project-title">Milk Dairy Display System</h3>
       <div class="project-meta">
         <span>RS232 multi-machine</span>
@@ -1020,10 +1070,10 @@
     </div>
   </article>
 
-  <!-- 15 Stair Climbing Robot -->
-  <article class="project reverse">
+  <!-- 16 Stair Climbing Robot -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">15 / Mechanical</div>
+      <div class="project-num">16 / Mechanical</div>
       <h3 class="project-title">Stair Climbing Robot</h3>
       <div class="project-meta">
         <span>Mechanical prototype</span>
@@ -1045,10 +1095,10 @@
     </div>
   </article>
 
-  <!-- 16 Self-Balancing Robot -->
-  <article class="project">
+  <!-- 17 Self-Balancing Robot -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">16 / Controls</div>
+      <div class="project-num">17 / Controls</div>
       <h3 class="project-title">Self-Balancing Robot</h3>
       <div class="project-meta">
         <span>IMU · Stepper motors</span>
@@ -1071,10 +1121,10 @@
     </div>
   </article>
 
-  <!-- 17 FPV Drone -->
-  <article class="project reverse">
+  <!-- 18 FPV Drone -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">17 / Competition</div>
+      <div class="project-num">18 / Competition</div>
       <h3 class="project-title">FPV Drone — IIT Bombay Competition</h3>
       <div class="project-meta">
         <span>IIT Bombay Drone Competition</span>
@@ -1103,10 +1153,10 @@
     </div>
   </article>
 
-  <!-- 18 Hand Sanitizer Machine -->
-  <article class="project">
+  <!-- 19 Hand Sanitizer Machine -->
+  <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">18 / Entrepreneurship</div>
+      <div class="project-num">19 / Entrepreneurship</div>
       <h3 class="project-title">Automated Hand Sanitizer Machine</h3>
       <div class="project-meta">
         <span>COVID-19 response</span>
@@ -1142,10 +1192,10 @@
     </div>
   </article>
 
-  <!-- 19 Onion Harvester -->
-  <article class="project reverse">
+  <!-- 20 Onion Harvester -->
+  <article class="project">
     <div class="project-text">
-      <div class="project-num">19 / Agritech</div>
+      <div class="project-num">20 / Agritech</div>
       <h3 class="project-title">Self-Propelled Onion Harvester</h3>
       <div class="project-meta">
         <span>Team project · Electronics lead</span>
