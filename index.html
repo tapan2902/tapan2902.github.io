@@ -3,8 +3,23 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Portfolio — Robotics & Mechatronics Engineering</title>
+<title>Tapan Patil — Robotics & Mechatronics Engineering</title>
 <meta name="description" content="A portfolio of robotics, mechatronics, and embedded systems projects: SLAM, custom motor controllers, combat robots, drones, and industrial automation." />
+
+<link rel="canonical" href="https://tapan2902.github.io/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231a1814'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23f5a572' text-anchor='middle'%3ETP%3C/text%3E%3C/svg%3E" />
+
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tapan2902.github.io/" />
+<meta property="og:title" content="Tapan Patil — Robotics &amp; Mechatronics Engineering" />
+<meta property="og:description" content="20 robotics, mechatronics, and embedded systems projects: SLAM, custom motor controllers, combat robots, drones, and industrial automation." />
+<meta property="og:image" content="https://tapan2902.github.io/images/hammer-saw-1.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Tapan Patil — Robotics &amp; Mechatronics Engineering" />
+<meta name="twitter:description" content="20 robotics, mechatronics, and embedded systems projects: SLAM, custom motor controllers, combat robots, drones, and industrial automation." />
+<meta name="twitter:image" content="https://tapan2902.github.io/images/hammer-saw-1.jpg" />
+
+<script>document.documentElement.classList.add('js');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,7 +31,8 @@
     --bg-deep: #ebe6dc;
     --ink: #1a1814;
     --ink-soft: #4a4640;
-    --ink-faint: #8a857c;
+    --ink-faint: #6b665e;
+    --ink-faint-on-dark: #a39e94;
     --accent: #c2410c;
     --accent-deep: #8a2c08;
     --rule: #d9d3c5;
@@ -82,6 +98,7 @@
     text-decoration: none;
   }
   @media (max-width: 640px) {
+    nav .brand-sub { display: none; }
     nav { padding: 0.75rem 1.25rem; }
     nav .links a { margin-left: 1rem; font-size: 0.7rem; }
   }
@@ -301,6 +318,7 @@
   .project-imgs {
     display: grid;
     gap: 0.75rem;
+    align-self: center; /* don't stretch to the height of long text columns */
   }
   .project-imgs.single { grid-template-columns: 1fr; }
   .project-imgs.duo { grid-template-columns: 1fr 1fr; }
@@ -322,14 +340,18 @@
     aspect-ratio: 4/3;
   }
   .project-imgs.single figure { aspect-ratio: 16/10; }
-  .project-imgs figure img {
+  .project-imgs.triple .img-a { aspect-ratio: auto; } /* fill both rows */
+  .project-imgs figure img,
+  .project-imgs figure video {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.6s ease;
     filter: saturate(1.05);
   }
-  .project-imgs figure:hover img { transform: scale(1.04); }
+  .project-imgs figure:hover img,
+  .project-imgs figure:hover video { transform: scale(1.04); }
 
   .project-imgs figcaption {
     position: absolute;
@@ -345,6 +367,10 @@
     transition: opacity 0.3s ease;
   }
   .project-imgs figure:hover figcaption { opacity: 1; }
+  /* touch screens have no hover: always show captions */
+  @media (hover: none) {
+    .project-imgs figcaption { opacity: 1; }
+  }
 
   /* ============ SKILLS / ABOUT ============ */
   .about {
@@ -427,7 +453,7 @@
     font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.15em;
-    color: var(--ink-faint);
+    color: var(--ink-faint-on-dark);
     margin-bottom: 0.4rem;
     display: block;
   }
@@ -440,7 +466,7 @@
     font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: var(--ink-faint);
+    color: var(--ink-faint-on-dark);
     margin-top: 2rem;
     display: flex;
     justify-content: space-between;
@@ -464,15 +490,32 @@
   .fade-in.d4 { animation-delay: 0.55s; }
   .fade-in.d5 { animation-delay: 0.7s; }
 
-  .project {
+  /* only hide projects when JS is running to reveal them */
+  .js .project {
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.8s ease, transform 0.8s ease;
   }
-  .project.visible {
+  .js .project.visible {
     opacity: 1;
     transform: translateY(0);
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .fade-in { animation: none; opacity: 1; }
+    .js .project { opacity: 1; transform: none; transition: none; }
+    .project-imgs figure img,
+    .project-imgs figure video { transition: none; }
+    .project-imgs figure:hover img,
+    .project-imgs figure:hover video { transform: none; }
+  }
+
+  .tag-link {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  .tag-link:hover { text-decoration: none; }
 
   /* selection */
   ::selection { background: var(--accent); color: var(--bg); }
@@ -481,7 +524,7 @@
 <body>
 
 <nav>
-  <span class="brand">Robotics&nbsp;·&nbsp;Mechatronics&nbsp;·&nbsp;Embedded</span>
+  <span class="brand">Tapan&nbsp;Patil<span class="brand-sub">&nbsp;·&nbsp;Robotics&nbsp;·&nbsp;Mechatronics&nbsp;·&nbsp;Embedded</span></span>
   <span class="links">
     <a href="#work">Work</a>
     <a href="#about">About</a>
@@ -492,7 +535,7 @@
 <header class="hero">
   <div>
     <div class="hero-meta fade-in">
-      <span>Portfolio / Vol. 01</span>
+      <span>Tapan Patil / Portfolio</span>
       <span>20 Projects</span>
       <span>2019 — 2026</span>
     </div>
@@ -513,7 +556,7 @@
 
   <div class="hero-footer fade-in d3">
     <div class="hero-stat">
-      <span class="num">16</span>
+      <span class="num">20</span>
       <span class="label">Projects delivered</span>
     </div>
     <div class="hero-stat">
@@ -578,11 +621,11 @@
         <span class="tag">Ball Screw</span><span class="tag">Slider-Crank</span>
         <span class="tag">Frameless BLDC</span><span class="tag">Toleranced Drawings</span>
         <span class="tag">Combat Robotics</span>
-        <a href="https://github.com/tapan2902/hammer-saw-arm-actuator" class="tag" style="color:var(--accent);border-color:var(--accent);text-decoration:none;" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/tapan2902/hammer-saw-arm-actuator" class="tag tag-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </div>
     <div class="project-imgs triple">
-      <figure class="img-a"><img src="images/hammer-saw-motion.gif" alt="Animated CAD of the arm actuator swinging through its full stroke" loading="lazy"><figcaption>Full 200° swing: screw, slider-crank, gear stage</figcaption></figure>
+      <figure class="img-a"><video src="images/hammer-saw-motion.mp4" poster="images/hammer-saw-motion-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animated CAD of the arm actuator swinging through its full stroke"></video><figcaption>Full 200° swing: screw, slider-crank, gear stage</figcaption></figure>
       <figure><img src="images/hammer-saw-1.jpg" alt="Isometric CAD render of the hammer-saw arm actuator" loading="lazy"><figcaption>Isometric assembly</figcaption></figure>
       <figure><img src="images/hammer-saw-2.jpg" alt="Section view of the frameless motor and bearing arrangement" loading="lazy"><figcaption>Motor section: preloaded 7000 pair</figcaption></figure>
     </div>
@@ -606,7 +649,7 @@
         β control how aggressively the agent prioritizes transit over car throughput.
         Biggest finding: three hyperparameter changes produced a 4× improvement over
         naive DQN with no algorithm change at all. A well-configured Linear SARSA —
-        a 1970s algorithm — beat the first deep RL agent outright: 675s vs 2,197s
+        a 1990s algorithm — beat the first deep RL agent outright: 675s vs 2,197s
         average wait. The reward signal was the bottleneck, not the model.
       </p>
       <div class="project-stats">
@@ -623,7 +666,7 @@
         <span class="tag">Reinforcement Learning</span><span class="tag">SUMO-RL</span>
         <span class="tag">DQN</span><span class="tag">Reward Design</span>
         <span class="tag">Transit Priority</span><span class="tag">Python</span>
-        <a href="https://github.com/GaurangGhadi/Bus_Priority_Traffic_RL/tree/main" class="tag" style="color:var(--accent);border-color:var(--accent);text-decoration:none;" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/GaurangGhadi/Bus_Priority_Traffic_RL/tree/main" class="tag tag-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </div>
     <div class="project-imgs single">
@@ -638,7 +681,7 @@
       <h3 class="project-title">Maze-Solving Robot: PID, LQR, MPC & SMC</h3>
       <div class="project-meta">
         <span>Northeastern University</span>
-        <span>CS 5180 · MATLAB</span>
+        <span>MATLAB</span>
         <span>Unicycle Robot · PRM Planning</span>
       </div>
       <p class="project-desc">
@@ -649,7 +692,7 @@
         execution time were recorded across all maze sizes. LQR won on efficiency:
         fewest control steps, linear time scaling, best overall accuracy. MPC
         excelled at tight turns but at 2.5× the compute cost. The result: algorithm
-        complexity does not predict performance — tuning and reward structure do.
+        complexity does not predict performance — model fit and tuning do.
       </p>
       <div class="project-stats">
         <div class="pstat">
@@ -665,11 +708,11 @@
         <span class="tag">LQR</span><span class="tag">MPC</span>
         <span class="tag">PID</span><span class="tag">Sliding Mode Control</span>
         <span class="tag">PRM</span><span class="tag">MATLAB</span>
-        <a href="https://github.com/tapan2902/Maze-Solving-Robot/tree/main" class="tag" style="color:var(--accent);border-color:var(--accent);text-decoration:none;" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/tapan2902/Maze-Solving-Robot/tree/main" class="tag tag-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </div>
     <div class="project-imgs single">
-      <figure><img src="images/maze_solving_robot_project.png" alt="Maze-solving robot controller comparison" loading="lazy"><figcaption>Controller benchmark — 7 maze sizes</figcaption></figure>
+      <figure><img src="images/maze_solving_robot_project.jpg" alt="Maze-solving robot controller comparison" loading="lazy"><figcaption>Controller benchmark — 7 maze sizes</figcaption></figure>
     </div>
   </article>
 
@@ -1328,6 +1371,14 @@
     { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
   );
   document.querySelectorAll('.project').forEach((el) => observer.observe(el));
+
+  // Respect reduced-motion: stop autoplaying animations
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach((v) => {
+      v.removeAttribute('autoplay');
+      v.pause();
+    });
+  }
 </script>
 
 </body>
