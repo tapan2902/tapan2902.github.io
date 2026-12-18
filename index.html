@@ -12,11 +12,11 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://tapan2902.github.io/" />
 <meta property="og:title" content="Tapan Patil — Robotics &amp; Mechatronics Engineering" />
-<meta property="og:description" content="20 robotics, mechatronics, and embedded systems projects: SLAM, custom motor controllers, combat robots, drones, and industrial automation." />
+<meta property="og:description" content="21 robotics, mechatronics, and embedded systems projects: SLAM, custom motor controllers, combat robots, drones, and industrial automation." />
 <meta property="og:image" content="https://tapan2902.github.io/images/hammer-saw-1.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Tapan Patil — Robotics &amp; Mechatronics Engineering" />
-<meta name="twitter:description" content="20 robotics, mechatronics, and embedded systems projects: SLAM, custom motor controllers, combat robots, drones, and industrial automation." />
+<meta name="twitter:description" content="21 robotics, mechatronics, and embedded systems projects: SLAM, custom motor controllers, combat robots, drones, and industrial automation." />
 <meta name="twitter:image" content="https://tapan2902.github.io/images/hammer-saw-1.jpg" />
 
 <script>document.documentElement.classList.add('js');</script>
@@ -536,7 +536,7 @@
   <div>
     <div class="hero-meta fade-in">
       <span>Tapan Patil / Portfolio</span>
-      <span>20 Projects</span>
+      <span>21 Projects</span>
       <span>2019 — 2026</span>
     </div>
 
@@ -556,7 +556,7 @@
 
   <div class="hero-footer fade-in d3">
     <div class="hero-stat">
-      <span class="num">20</span>
+      <span class="num">21</span>
       <span class="label">Projects delivered</span>
     </div>
     <div class="hero-stat">
@@ -575,14 +575,14 @@
 </header>
 
 <div class="section-head" id="work">
-  <div class="eyebrow">Selected work · 01—20</div>
+  <div class="eyebrow">Selected work · 01—21</div>
   <h2>Projects, in order of depth.</h2>
 </div>
 
 <main class="projects">
 
   <!-- 01 Hammer Saw Arm Actuator -->
-  <article class="project reverse">
+  <article class="project">
     <div class="project-text">
       <div class="project-num">01 / Mechanical</div>
       <h3 class="project-title">Ball-Screw Arm Actuator for a Hammer-Saw Combat Robot</h3>
@@ -632,7 +632,7 @@
   </article>
 
   <!-- 02 RL Traffic Signal Control -->
-  <article class="project">
+  <article class="project reverse">
     <div class="project-text">
       <div class="project-num">02 / Research</div>
       <h3 class="project-title">Adaptive Traffic Signal Control via RL</h3>
@@ -675,7 +675,7 @@
   </article>
 
   <!-- 03 Maze-Solving Robot -->
-  <article class="project reverse">
+  <article class="project">
     <div class="project-text">
       <div class="project-num">03 / Controls</div>
       <h3 class="project-title">Maze-Solving Robot: PID, LQR, MPC & SMC</h3>
@@ -717,10 +717,65 @@
     </div>
   </article>
 
-  <!-- 04 Tunnel SLAM -->
-  <article class="project">
+  <!-- 04 NeuROAM -->
+  <article class="project reverse">
     <div class="project-text">
       <div class="project-num">04 / Research</div>
+      <h3 class="project-title">NeuROAM: Five-Robot Collaborative SLAM Dataset</h3>
+      <div class="project-meta">
+        <span>Northeastern University · Institute for Experiential Robotics</span>
+        <span>Co-author · Submitted to IJRR</span>
+      </div>
+      <p class="project-desc">
+        NeuROAM is a dataset for collaborative SLAM (C-SLAM, robots mapping
+        together). Five different robots recorded at the same time across
+        Northeastern's Boston campus: Spot, Hunter, Scout Mini, Go2 and Go2-W.
+        Each carried the same payload: stereo FLIR cameras, an Ouster LiDAR,
+        a VectorNav IMU and a Jetson Orin Nano, with a u-blox GNSS receiver
+        that put every sensor on one shared clock and a Doodle Labs mesh radio
+        that logged the real links between robots. The routes go through the
+        conditions that break SLAM: 14 floors across two buildings, 28 elevator
+        rides, unlit basements, glass atria and crowds during class changes.
+        I was on the robot-wrangling team. I helped design the robots' routes so
+        they would cross each other's paths and create the revisits the
+        benchmark needed, designed the first version of the payload mounts,
+        and managed the robots during the collection. Every one of the eight
+        SLAM systems benchmarked lost tracking at least once on the full
+        multi-floor routes. Even with perfect odometry, both C-SLAM systems
+        merged floors that look alike.
+      </p>
+      <div class="project-stats">
+        <div class="pstat">
+          <span class="num">12.7<small>km</small></span>
+          <span class="label">Over 3.95 h of robot runs</span>
+        </div>
+        <div class="pstat">
+          <span class="num">5</span>
+          <span class="label">Robots running at once</span>
+        </div>
+        <div class="pstat">
+          <span class="num">246</span>
+          <span class="label">Verified revisits</span>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">Multi-Robot SLAM</span><span class="tag">ROS 2</span>
+        <span class="tag">LiDAR</span><span class="tag">Field Operations</span>
+        <span class="tag">Route Planning</span><span class="tag">Payload Mounts</span>
+        <span class="tag">Mesh Networking</span>
+        <a href="https://neufieldrobotics.github.io/NeuROAM/" class="tag tag-link" target="_blank" rel="noopener noreferrer">Project page ↗</a>
+        <a href="https://huggingface.co/datasets/NEUFR/NeuROAM" class="tag tag-link" target="_blank" rel="noopener noreferrer">Dataset ↗</a>
+      </div>
+    </div>
+    <div class="project-imgs single">
+      <figure style="aspect-ratio: 465/405;"><img src="images/neuroam-map.jpg" alt="Campus map with the NeuROAM robots' ground-truth trajectories around Northeastern's Boston campus" loading="lazy"><figcaption>Robot trajectories across campus</figcaption></figure>
+    </div>
+  </article>
+
+  <!-- 05 Tunnel SLAM -->
+  <article class="project">
+    <div class="project-text">
+      <div class="project-num">05 / Research</div>
       <h3 class="project-title">Underground Tunnel 3D Mapping</h3>
       <div class="project-meta">
         <span>Northeastern University</span>
@@ -754,10 +809,10 @@
     </div>
   </article>
 
-  <!-- 05 ROS2 SLAM Robot -->
+  <!-- 06 ROS2 SLAM Robot -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">05 / Research</div>
+      <div class="project-num">06 / Research</div>
       <h3 class="project-title">ROS2 SLAM Testing Platform</h3>
       <div class="project-meta">
         <span>Personal project</span>
@@ -783,10 +838,10 @@
     </div>
   </article>
 
-  <!-- 06 Combat Robot -->
+  <!-- 07 Combat Robot -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">06 / Competition</div>
+      <div class="project-num">07 / Competition</div>
       <h3 class="project-title">Plastic Antweight Combat Robot</h3>
       <div class="project-meta">
         <span>NU Robotics</span>
@@ -821,10 +876,10 @@
     </div>
   </article>
 
-  <!-- 07 ABU ROBOCON -->
+  <!-- 08 ABU ROBOCON -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">07 / Team lead</div>
+      <div class="project-num">08 / Team lead</div>
       <h3 class="project-title">ABU ROBOCON</h3>
       <div class="project-meta">
         <span>Rajarshi Shahu College of Engineering</span>
@@ -860,10 +915,10 @@
     </div>
   </article>
 
-  <!-- 08 IoT Vehicle Tracking -->
+  <!-- 09 IoT Vehicle Tracking -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">08 / IoT</div>
+      <div class="project-num">09 / IoT</div>
       <h3 class="project-title">IoT Vehicle Tracking System</h3>
       <div class="project-meta">
         <span>Rajarshi Shahu College</span>
@@ -894,10 +949,10 @@
     </div>
   </article>
 
-  <!-- 09 Motor Driven Roller -->
+  <!-- 10 Motor Driven Roller -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">09 / Startup</div>
+      <div class="project-num">10 / Startup</div>
       <h3 class="project-title">Motor Driven Roller <span style="color: var(--ink-faint); font-size: 0.7em;">(MDR)</span></h3>
       <div class="project-meta">
         <span>RollNDrive Pvt Ltd · Co-founder</span>
@@ -932,10 +987,10 @@
     </div>
   </article>
 
-  <!-- 10 Mecanum Sorter -->
+  <!-- 11 Mecanum Sorter -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">10 / Industrial</div>
+      <div class="project-num">11 / Industrial</div>
       <h3 class="project-title">Mecanum Wheel Parcel Sorter</h3>
       <div class="project-meta">
         <span>RollNDrive</span>
@@ -969,10 +1024,10 @@
     </div>
   </article>
 
-  <!-- 11 BLDC Motor Controller -->
+  <!-- 12 BLDC Motor Controller -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">11 / Hardware</div>
+      <div class="project-num">12 / Hardware</div>
       <h3 class="project-title">Closed-Loop BLDC Motor Controller</h3>
       <div class="project-meta">
         <span>RollNDrive · Custom PCB</span>
@@ -998,10 +1053,10 @@
     </div>
   </article>
 
-  <!-- 12 All-in-One Motherboard -->
+  <!-- 13 All-in-One Motherboard -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">12 / Hardware</div>
+      <div class="project-num">13 / Hardware</div>
       <h3 class="project-title">All-in-One Robotics Motherboard</h3>
       <div class="project-meta">
         <span>Robot Sumo · Robot Soccer</span>
@@ -1028,10 +1083,10 @@
     </div>
   </article>
 
-  <!-- 13 High-Power Motor Controller -->
+  <!-- 14 High-Power Motor Controller -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">13 / Hardware</div>
+      <div class="project-num">14 / Hardware</div>
       <h3 class="project-title">High-Power Brushed DC Motor Controller</h3>
       <div class="project-meta">
         <span>Custom PCB</span>
@@ -1056,10 +1111,10 @@
     </div>
   </article>
 
-  <!-- 14 Wire Cutting Machine -->
+  <!-- 15 Wire Cutting Machine -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">14 / Industrial</div>
+      <div class="project-num">15 / Industrial</div>
       <h3 class="project-title">Automatic Wire Cutting Machine</h3>
       <div class="project-meta">
         <span>ATmega-based controller</span>
@@ -1083,10 +1138,10 @@
     </div>
   </article>
 
-  <!-- 15 Milk Dairy Display -->
+  <!-- 16 Milk Dairy Display -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">15 / Industrial</div>
+      <div class="project-num">16 / Industrial</div>
       <h3 class="project-title">Milk Dairy Display System</h3>
       <div class="project-meta">
         <span>RS232 multi-machine</span>
@@ -1110,10 +1165,10 @@
     </div>
   </article>
 
-  <!-- 16 Stair Climbing Robot -->
+  <!-- 17 Stair Climbing Robot -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">16 / Mechanical</div>
+      <div class="project-num">17 / Mechanical</div>
       <h3 class="project-title">Stair Climbing Robot</h3>
       <div class="project-meta">
         <span>Mechanical prototype</span>
@@ -1135,10 +1190,10 @@
     </div>
   </article>
 
-  <!-- 17 Self-Balancing Robot -->
+  <!-- 18 Self-Balancing Robot -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">17 / Controls</div>
+      <div class="project-num">18 / Controls</div>
       <h3 class="project-title">Self-Balancing Robot</h3>
       <div class="project-meta">
         <span>IMU · Stepper motors</span>
@@ -1161,10 +1216,10 @@
     </div>
   </article>
 
-  <!-- 18 FPV Drone -->
+  <!-- 19 FPV Drone -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">18 / Competition</div>
+      <div class="project-num">19 / Competition</div>
       <h3 class="project-title">FPV Drone — IIT Bombay Competition</h3>
       <div class="project-meta">
         <span>IIT Bombay Drone Competition</span>
@@ -1193,10 +1248,10 @@
     </div>
   </article>
 
-  <!-- 19 Hand Sanitizer Machine -->
+  <!-- 20 Hand Sanitizer Machine -->
   <article class="project reverse">
     <div class="project-text">
-      <div class="project-num">19 / Entrepreneurship</div>
+      <div class="project-num">20 / Entrepreneurship</div>
       <h3 class="project-title">Automated Hand Sanitizer Machine</h3>
       <div class="project-meta">
         <span>COVID-19 response</span>
@@ -1232,10 +1287,10 @@
     </div>
   </article>
 
-  <!-- 20 Onion Harvester -->
+  <!-- 21 Onion Harvester -->
   <article class="project">
     <div class="project-text">
-      <div class="project-num">20 / Agritech</div>
+      <div class="project-num">21 / Agritech</div>
       <h3 class="project-title">Self-Propelled Onion Harvester</h3>
       <div class="project-meta">
         <span>Team project · Electronics lead</span>
